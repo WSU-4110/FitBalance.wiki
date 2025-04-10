@@ -74,6 +74,19 @@ Sprint 2 detailed progress overview
 * Ahmad Hamdaan: Assigned backend work for the Nutrition page.
 * Ibrahim Mohammed: Assigned backend work for the Calories page."
 
+### Scrum Meeting  2/25
+Location: Student Center
+
+Date: 25 Feb 2025
+
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
+* Team members shares their progress for sprint 2
+
+Sprint 2 detailed progress overview 
+* Anwarul Azim: Implement Sign In functionality for the backend, allowing users to sign in using their email. Begin working on the Sign Up feature.
+* Md Ikbal Hussain: Completed the backend work for the Home page and implemented some backend functionality for the Workout page.
+* Ahmad Hamdaan: Completed most of the backend functionality for the Nutrition page.
+* Ibrahim Mohammed: Conducting research for the Calories page backend and implementing some key features first.
 
 
 
