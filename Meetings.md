@@ -23,8 +23,9 @@ Date: 4 Feb 2025
 
 Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
 * Team members shared their progress on Sprint 1.
+* Our main goal for Sprint 1 is to complete all frontend work for the website.
 
-### Sprint 1 detailed progress overview 
+Sprint 1 detailed progress overview 
 * Anwarul Azim: Start working on Account page frontend.
 * Md Ikbal Hussain: Start working on Home and Workout page frontend.
 * Ahmad Hamdaan: Start working on Nutrition's page frontend. 
