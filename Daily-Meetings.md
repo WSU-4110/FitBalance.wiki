@@ -130,6 +130,23 @@ Sprint 2 detailed progress overview
 * Ahmad Hamdaan: Reviewing all backend code and functionality for the Nutrition page before the presentation.
 * Ibrahim Mohammed: Reviewing all backend code and functionality for the Calories page  before the presentation.
 
+### Scrum Meeting  3/11
+Location: Discord
+
+Date: 11 March 2025
+
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
+* Team members assign label's for sprint 3
+* Primarily focused on the database for data storage and enhancing the user experience.
+
+Sprint 3 detailed progress overview 
+* Anwarul Azim: Setup firebase as database. 
+* Md Ikbal Hussain: Started working on the Nutrition and Calories pages to store user information with the help of Ahmad Hamdaan.  
+* Ahmad Hamdaan: Started working on the Nutrition and Calories pages to store user information with the help of Md Ikbal Hussain.
+* Ibrahim Mohammed: Started working on creating PDF plans.
+
+
+
 
 
 
