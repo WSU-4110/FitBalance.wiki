@@ -31,6 +31,34 @@ Sprint 1 detailed progress overview
 * Ahmad Hamdaan: Start working on Nutrition's page frontend. 
 * Ibrahim Mohammed: Start working on Calories page frontend.
 
+### Scrum Meeting  2/6 
+Location: Zoom Online metting
+
+Date: 6 Feb 2025
+
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
+* Team members shared their progress on Sprint 1.
+
+Sprint 1 detailed progress overview 
+* Anwarul Azim: Create a properly structured basic UI for the Account page.
+* Md Ikbal Hussain: Home page is complete; now starting work on the Workout page.
+* Ahmad Hamdaan: Implement some basic features for the Nutrition page UI 
+* Ibrahim Mohammed: Research and implement all necessary math calculations for the Calories page frontend.
+
+### Scrum Meeting  2/11 
+Location: State Hall
+
+Date: 11 Feb 2025
+
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
+* Team members shared their progress on Sprint 1.
+
+Sprint 1 detailed progress overview 
+* Anwarul Azim: Implement the Account page frontend, including Sign In and Sign Up and others functionality.
+* Md Ikbal Hussain: The Home and Workout page frontends are complete. Also created reusable components for buttons, navigation, and other UI elements.
+* Ahmad Hamdaan: Completed the frontend work for the Nutrition page.
+* Ibrahim Mohammed: Completed the frontend work for the Calories page frontend.
+
 
 
 
