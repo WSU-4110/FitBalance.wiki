@@ -1,20 +1,38 @@
 ### SRS Meeting 1/21
 Location: Student Center
 
-Date: 21 Feb 2025
+Date: 21 January 2025
 
-Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
 * Team members defined the functional and non functional  requirements for the project.
 * Team members created the Figma design for the website.
 
 ### SRS Meeting 1/29
 Location: Discord 
 
-Date: 29 Feb 2025
+Date: 29 January 2025
 
-Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
 * Team members created issues on GitHub based on the functional and non-functional requirements.
 * We labeled the issues for Sprint 1 and distributed tasks among the team members.   
+
+### Scrum Meeting  2/4 
+Location: Student Center
+
+Date: 4 Feb 2025
+
+Attend: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain.
+* Team members shared their progress on Sprint 1.
+
+### Sprint 1 detailed progress overview 
+* Anwarul Azim: Start working on Account page frontend.
+* Md Ikbal Hussain: Start working on Home and Workout page frontend.
+* Ahmad Hamdaan: Start working on Nutrition's page frontend. 
+* Ibrahim Mohammed: Start working on Calories page frontend.
+
+
+
+
 
 
 
