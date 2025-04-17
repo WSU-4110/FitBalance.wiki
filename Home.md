@@ -4,13 +4,13 @@ FitBalance is a fitness-focused web application that empowers users to take cont
 
 # Team Members: 
 
-##  Md Ikbal Hussain
+##  Md Ikbal Hussain 👨💻
 
-##  Ibrahim Mohammed  
+##  Ibrahim Mohammed  👨💻
 
-##  Anwarul Azim
+##  Anwarul Azim 👨💻
 
-##  Ahmad Hamdaan
+##  Ahmad Hamdaan 👨💻
 
 
 
