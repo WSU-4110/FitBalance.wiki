@@ -1,6 +1,6 @@
- ##Individual Contributions & Observations
+## Individual Contributions & Observations
 
-Ahmad Hamdaan
+### Ahmad Hamdaan
 
 Work:
 
@@ -17,7 +17,7 @@ Backend API delays impacted frontend testing.
 PDF formatting issues required multiple fixes.
 
 
-Ibrahim Mohammed
+### Ibrahim Mohammed
 
 Work:
 
@@ -31,7 +31,7 @@ Complex food data schemas.
 
 Frontend-backend data mapping was time-consuming.
 
-Anwarul Azim
+### Anwarul Azim
 
 Work:
 
@@ -51,7 +51,7 @@ Feedback:
 
 "Earlier design reviews would prevent last-minute UI changes."
 
-Md Ikbal Hussain
+### Md Ikbal Hussain
 
 Work:
 
@@ -69,13 +69,14 @@ Feedback:
 
 "Automated testing for responsive design would save effort."
 
-2. Team-Level Insights
+## Team-Level Insights
+
 What Went Well:
 ✅ All frontend/backend tasks were completed on schedule.
 ✅ Strong collaboration during Database work.
 ✅ Peer testing improved code quality and find bugs easily bugs).
 
-Challenges:
+### Challenges:
 ⚠️ Frontend-Backend Handoffs:
 
 API mismatches caused rework (e.g., Calories page).
