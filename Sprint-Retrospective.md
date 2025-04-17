@@ -72,6 +72,7 @@ Feedback:
 ## Team-Level Insights
 
 What Went Well:
+
 ✅ All frontend/backend tasks were completed on schedule.
 
 ✅ Strong collaboration during Database work.
