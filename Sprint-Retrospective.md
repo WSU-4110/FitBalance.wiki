@@ -1,7 +1,4 @@
-
-Team: Ibrahim Mohammed, Ahmad Hamdaan, Anwarul Azim, Md Ikbal Hussain
-
-1. Individual Contributions & Observations
+ ##Individual Contributions & Observations
 
 Ahmad Hamdaan
 
