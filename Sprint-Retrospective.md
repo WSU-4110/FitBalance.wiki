@@ -73,7 +73,9 @@ Feedback:
 
 What Went Well:
 ✅ All frontend/backend tasks were completed on schedule.
+
 ✅ Strong collaboration during Database work.
+
 ✅ Peer testing improved code quality and find bugs easily bugs).
 
 ### Challenges:
